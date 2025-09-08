@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>UEFN Missing Asset Checker</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <h1>🔎 UEFN Missing Asset Checker</h1>
+
+  <h2>Before</h2>
+  <textarea id="beforeBox" placeholder="Paste BEFORE actor dump here..."></textarea>
+
+  <h2>After</h2>
+  <textarea id="afterBox" placeholder="Paste AFTER actor dump here..."></textarea>
+
+  <div class="controls">
+    <button id="compareButton">Compare</button>
+    <button onclick="copyField('outputBox')">📋 Copy Results</button>
+  </div>
+
+  <h2>📝 Missing Assets (grouped)</h2>
+  <textarea id="outputBox" readonly placeholder="Results will appear here..."></textarea>
+
+  <script src="script.js"></script>
+</body>
+</html>
